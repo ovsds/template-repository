@@ -78,6 +78,13 @@
       }
     },
     {
+      "name": "With Build",
+      "parameters": {
+        "with_build": "true",
+        "with_zizmor": "true"
+      }
+    },
+    {
       "name": "With Docker",
       "parameters": {
         "with_docker": "true"
